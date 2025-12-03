@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AgentMigrationStateService">
+    <option name="migrationStatus" value="IN_PROGRESS" />
+    <option name="pendingSessionIds">
+      <option value="540d0ce1-4277-43c9-91ca-b2dd3d11f4c3" />
+      <option value="626403ea-8b53-4f5a-b5b3-d38d305582d5" />
+      <option value="75c55359-35d5-4564-835c-bee724dfb910" />
+      <option value="76660e0c-cbbf-497c-9de7-0d8d1866aff8" />
+    </option>
+    <option name="pendingTurns">
+      <map>
+        <entry key="540d0ce1-4277-43c9-91ca-b2dd3d11f4c3">
+          <value>
+            <set>
+              <option value="058bf974-1784-4958-980a-202431a9e2ea" />
+              <option value="3b2c4d1b-5cc3-4931-8053-33f60a0a0c97" />
+              <option value="7b4e8b01-be8c-486a-b978-536ce2a5a0c5" />
+              <option value="9ea22319-7873-41a5-8542-2fabba1d296f" />
+              <option value="cdbb2e6e-7478-4089-91d9-dc1b43a1af7d" />
+            </set>
+          </value>
+        </entry>
+        <entry key="626403ea-8b53-4f5a-b5b3-d38d305582d5">
+          <value>
+            <set>
+              <option value="9b669412-bd09-47fe-b589-28d460a153f6" />
+              <option value="1426c3c9-7f7f-42a7-9746-a846fee9a1aa" />
+              <option value="e5ba6681-c144-4c08-931f-dfd999d5b053" />
+              <option value="ed589394-1501-450d-b247-e6981184a6d3" />
+              <option value="9cfe7ec2-9bcf-412b-b3dd-d18f32499e42" />
+              <option value="9f3cb66d-99a1-4c67-ba49-695118d98e7a" />
+            </set>
+          </value>
+        </entry>
+        <entry key="75c55359-35d5-4564-835c-bee724dfb910">
+          <value>
+            <set>
+              <option value="12015c55-8dba-4c8a-b2f6-9372ad877cf1" />
+              <option value="1a0e31da-fa62-40ba-a557-7ef808cadbe2" />
+              <option value="279f3fea-f8fc-43f6-863f-0f267bb69b8a" />
+              <option value="2ef35ec7-cc4b-4cb4-bc4f-09d4c6952f1c" />
+              <option value="3a1876c9-edbe-4a0e-8c46-0a08533a51cb" />
+              <option value="42397acd-5648-4f9c-83aa-3e5a5fe66190" />
+              <option value="5032cfcb-56b0-467d-9ee9-e1b37803ab80" />
+              <option value="87767e11-aba9-4918-9902-28d256b6a2fc" />
+              <option value="af8b1545-d078-4c08-8804-834f4df600e3" />
+              <option value="cc760734-8030-4aee-8e8b-c85826dbfc69" />
+              <option value="e0c742de-2a67-41a0-ae42-07ba4c740e19" />
+              <option value="e40bde8a-0fc2-4489-818e-d0d90607ccca" />
+              <option value="eb702982-adcf-48ca-8e99-69b3aa711ca3" />
+              <option value="ebec6447-8f72-4dde-80cc-fae13e984c4a" />
+            </set>
+          </value>
+        </entry>
+        <entry key="76660e0c-cbbf-497c-9de7-0d8d1866aff8">
+          <value>
+            <set>
+              <option value="1320cae0-6c64-4ee7-91fc-dda20ff74a42" />
+              <option value="1506f19d-3200-4da6-96b3-d8899879a78e" />
+              <option value="2be8648e-bbcf-4584-b940-ac38a0466335" />
+              <option value="42801f5a-0b65-4ed3-984e-846e4989b579" />
+              <option value="94c11d2d-4176-4ff7-8157-2e3d7a0edb99" />
+              <option value="e54eaec8-356c-4509-ba64-ef847b1d3d3d" />
+              <option value="f6f55a98-d3c0-4cf5-8784-f28848ff79e2" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <pendingWorkingSetItems>
+      <entry key="540d0ce1-4277-43c9-91ca-b2dd3d11f4c3" />
+      <entry key="626403ea-8b53-4f5a-b5b3-d38d305582d5">
+        <set>
+          <option value="file://$PROJECT_DIR$/src/domain/adapters/PriceAdapter.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/payment/PaymentStrategy.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/payment/CashPayment.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/payment/CardPayment.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/command/OrderCommand.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/command/AddOrderCommand.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/command/BrewCoffeeCommand.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/command/OrderInvoker.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/observer/OrderListener.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/behaviors/observer/OrderEventPublisher.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/PaymentProcessor.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/CoffeeLogger.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/CoffeeShopFacade.java" />
+          <option value="file://$PROJECT_DIR$/src/utilities/ConsoleUI.java" />
+          <option value="file://$PROJECT_DIR$/src/domain/adapters/LegacyPriceProviderImpl.java" />
+          <option value="file://$PROJECT_DIR$/README.md" />
+        </set>
+      </entry>
+      <entry key="75c55359-35d5-4564-835c-bee724dfb910" />
+      <entry key="76660e0c-cbbf-497c-9de7-0d8d1866aff8" />
+      <entry key="cb3d6941-d5ef-4615-baf4-46015a2a2210" />
+    </pendingWorkingSetItems>
+  </component>
+</project>
